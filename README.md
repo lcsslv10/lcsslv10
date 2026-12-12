@@ -88,5 +88,5 @@ profil:
 
 <div align="center">
   <br />
-<script src="https://tryhackme.com/badge/t/f7f71fa9f8e450f13c5cf1e60f8c1008d2e5823a646e46458525f4a30b506600ba4a62bce4eaf95aee3763823187a8a2?theme=dark"></script>
+  <img src="https://tryhackme-badges.s3.amazonaws.com/lucasslv.png" alt="TryHackMe Badge" />
 </div>
