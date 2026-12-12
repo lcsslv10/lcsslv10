@@ -88,5 +88,5 @@ profil:
 
 <div align="center">
   <br />
-  <img src="https://tryhackme-badges.s3.amazonaws.com/lucasslv.png" alt="TryHackMe Badge" />
+<img src="https://cdn-images.tryhackme.com/public-profile/lucasslv/badge-dark-499d782bfb90.png" alt="lucasslv's TryHackMe badge." width="400">
 </div>
